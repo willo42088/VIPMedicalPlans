@@ -1,0 +1,10 @@
+{
+  "name": "github-role-test-repo",
+  "version": "1.0.0",
+  "description": "Safe sample repo for testing GitHub ownership and transfer roles.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "private": true
+}
